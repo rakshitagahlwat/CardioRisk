@@ -1,0 +1,21 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run CardioRisk dev server",
+			"type": "shell",
+			"command": "npm install && npm run dev -- --host 0.0.0.0",
+			"args": [],
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "Install and run CardioRisk",
+			"type": "shell",
+			"command": "npm install; if ($?) { npm run dev -- --host 0.0.0.0 }",
+			"args": [],
+			"isBackground": true,
+			"problemMatcher": []
+		}
+	]
+}
